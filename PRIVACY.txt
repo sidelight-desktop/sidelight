@@ -1,5 +1,5 @@
 Privacy
-Last changed: December 28, 2026
+Last changed: December 29, 2026
 
 IN SHORT
 There is no account, there are no ads, and Sidelight doesn't count or report how you use it. The people who make it get nothing from your PC.
@@ -15,6 +15,7 @@ Every service on the internet sees the address of the connection that asks. Apar
 - Exchange rates, only when you type a sum such as "100 usd to eur": the day's rates come from frankfurter.dev. Your sum is not sent.
 - Your calendar, only if you add one: the address you gave is read, straight from your calendar's own service.
 - Public holidays, only if you turn them on: Google's public calendar of the country you picked.
+- An artifact, only if you add one: its page is loaded from Claude.ai, as a browser would, and works like there while Home shows it. More below.
 - Free photos for a wallpaper, only when you look for one: Wikimedia Commons gets the name of the photo or the words of the search.
 
 WHAT OPENS IN YOUR BROWSER
@@ -24,6 +25,7 @@ MICROSOFT
 Sidelight draws Home with Microsoft Edge WebView2, which is a part of Windows. It includes Microsoft Defender SmartScreen, which collects information about you and sends it to Microsoft, as the Microsoft Privacy Statement ( https://aka.ms/privacy ) and the page on SmartScreen ( https://learn.microsoft.com/legal/microsoft-edge/privacy#smartscreen ) say. WebView2 also sends Microsoft diagnostic data. How much is set in Windows: Settings > Privacy & security > Diagnostics & feedback. If WebView2 is missing on your PC, setup gets it from Microsoft.
 
 CLAUDE AND OTHER AIS
+The Artifact widget is off until you add an artifact. It shows Claude's own page in a browser view of its own. If the artifact is private, you sign in on Claude's page, and that sign-in is kept in the folder above, as a browser keeps it. Sidelight sees neither your password nor what is on the page. The company behind Claude, Anthropic, sees that visit like any other, and its privacy policy applies: https://www.anthropic.com/legal/privacy
 Sidelight has no AI in it and sends nothing to one. If you make a wallpaper with an AI, you do that in that company's app, and its privacy rules apply. If you add Sidelight to the Claude app, Claude sees what you ask for, how your screens stand, pictures of the wallpapers made this way, and photos of yours only if you ask for one of them. It can't see your notes, apps or files.
 
 THE DOWNLOAD PAGE

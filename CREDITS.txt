@@ -1,20 +1,17 @@
 Where the pictures in the wallpapers come from
 
-Morning mist, Afternoon light, Evening sea and Pale moon are each made from one photograph on Unsplash (unsplash.com), used under the Unsplash License:
-  Morning mist      "Castle ruins on a hill above the fog at sunrise", Andreas Slotosch
-  Afternoon light   "Sunlit mountains and forests reflected in a serene lake", Alex Gomez (@agomez470)
-  Evening sea       "Sunset over a calm ocean", Daniel Carmona (@danicarber)
-  Pale moon         "Snowy Dolomites peaks at golden hour", v2osk (@v2osk)
-Small things were painted out, and the movement was added.
+Morning mist, Afternoon light, Evening sea and Pale moon are made from panoramas and photographs of Poly Haven (polyhaven.com), CC0. Light and colors were changed, some of them were put together, and the movement was added:
+  Morning mist      "Misty Pines", Greg Zaal
+  Afternoon light   "Kiara 8 Sunset", Greg Zaal; the sky: "Table Mountain 2 (Pure Sky)", Greg Zaal and Jarod Guest
+  Evening sea       "The Sky Is On Fire", Greg Zaal and Rico Cilliers
+  Pale moon         "Stierberg Sunrise", Grzegorz Wronkowski; the sky: "Kiara 1 Dawn", Greg Zaal; the moon: brightness from the Multiband Imager on Kaguya (JAXA/SELENE), near the poles Clementine (NASA/USGS), heights from LOLA (NASA/GSFC)
 Ruins is made from "bellapais_abbey_ruins" (Poly Haven, CC0).
 
-Star trails shows the 4,000 brightest stars in their true places and colors. The star list comes from d3-celestial, Copyright (c) 2015, Olaf Frohn, under the BSD 3-Clause License (its text is at the end of this file). The ridge below them is from the photograph of Morning mist.
+Star trails shows the 4,000 brightest stars in their true places and colors. The star list comes from d3-celestial, Copyright (c) 2015, Olaf Frohn, under the BSD 3-Clause License (its text is at the end of this file). The trees below them are the outlines of "Stierberg Sunrise" by Grzegorz Wronkowski (Poly Haven, CC0).
 
 The Deep is made from two photographs on Unsplash, used under the Unsplash License: light breaking through storm clouds over the sea, Tim Mossholder; a thunderstorm over the sea at night, Sotiris Savvides. Colors and light were changed, and the lightning was taken out of its photograph so that it can strike. The water is worked out, not photographed.
 
 Dunes is put together from three photographs of sand dunes by Marjan Taghipour (@marjantaghipour) on Unsplash, used under the Unsplash License. Colors and light were changed, and the blowing sand was added.
-
-The moon in Pale moon: Moon map by Solar System Scope (solarsystemscope.com/textures), based on NASA data, licensed under Creative Commons Attribution 4.0 (creativecommons.org/licenses/by/4.0). Shown as a globe, with its colors and contrast changed.
 
 Genesis Creation is made from the gas of the Cosmic Cliffs in the Carina Nebula, taken from public James Webb Space Telescope data. Credit: NASA, ESA, CSA, STScI. It was laid round a light; colors, light and motion were added.
 
@@ -25,13 +22,19 @@ Moon, Northern lights and Earthrise follow measured ground. Light, shadows, colo
 
 Lighthouse stands in the storm of The Deep, with the same two photographs on Unsplash under the Unsplash License: light breaking through storm clouds over the sea, Tim Mossholder; a thunderstorm over the sea at night, Sotiris Savvides. The tower was modeled for this wallpaper. Its rock and stone are scans from Poly Haven, CC0.
 
-The way home is put together from two photographs on Unsplash, used under the Unsplash License: a street lamp in the woods by Eric Stoynov, and a lantern in fog by Nick Fewings, for a second monitor. Color was taken out and put in anew; the drifting fog and the light were added.
+The way home is made from the panorama "Blaubeuren Night" by Andreas Mischok (Poly Haven, CC0). Only the light of the lamps was kept; the drifting fog, the moths and the movement were added.
 
 Old records, Christmas Eve, Back seat and Firefly jar are scenes built and rendered for these wallpapers. In them, from Poly Haven, CC0:
   Old records       "wood_table_001"
   Christmas Eve     "wood_table_001"
   Back seat         outlines of "fir_tree_01", "island_tree_01", "island_tree_02" and "tree_small_02"; the moon's brightness: Multiband Imager on Kaguya (JAXA/SELENE)
   Firefly jar       "weathered_planks", "fir_sapling_medium"
+
+Psalm 23 was painted with AI (ChatGPT), after an earlier version that was made for Sidelight with Claude from free photographs, measured terrain and 3D scans. That version's sources: photographs on Unsplash, under the Unsplash License, by Clark Wilson (@clarkjenk), Spencer Tamichi (@sktami), Samantha Fortney (@goldencoastlife) and Leonhard Niederwimmer (@lnlnln); a sky, stones and ground from Poly Haven, CC0; MakeHuman's body, CC0. The movement, the light and the lightning were added.
+
+Earth at night is drawn from the coastlines and cities of Natural Earth (naturalearthdata.com), public domain.
+
+Jellyfish was modeled and rendered for its wallpaper. Every wallpaper that isn't named here is worked out by Sidelight itself, without anybody's picture.
 
 d3-celestial
 Copyright (c) 2015, Olaf Frohn

@@ -1,0 +1,34 @@
+Privacy
+Last changed: December 28, 2026
+
+IN SHORT
+There is no account, there are no ads, and Sidelight doesn't count or report how you use it. The people who make it get nothing from your PC.
+
+WHAT STAYS ON YOUR PC
+Your notes, to-dos, settings, photos and calendar addresses are kept in the folder %LOCALAPPDATA%\DesktopOS and are not sent anywhere. The same goes for what Sidelight reads to show it to you, such as your apps, recent files, open windows, bookmarks and what is playing. Whoever can use your Windows account can read that folder. Uninstalling asks whether to keep it.
+
+WHAT SIDELIGHT ASKS THE INTERNET FOR
+Every service on the internet sees the address of the connection that asks. Apart from that, each of these gets only what stands here.
+- Weather: Open-Meteo.com gets a rough position (from Windows location, to about 5 miles) or the city you typed. Every half hour while Home is in sight. With Windows location off and no city typed, nothing is asked. Its logs are deleted after 90 days: https://open-meteo.com/en/terms
+- New versions: GitHub.com is asked for the list of versions at every start and once a day, and gets nothing about you or your PC. Customize > About turns it off.
+- Weather warnings, off until you turn them on: the National Weather Service of the United States (weather.gov) gets the same position.
+- Exchange rates, only when you type a sum such as "100 usd to eur": the day's rates come from frankfurter.dev. Your sum is not sent.
+- Your calendar, only if you add one: the address you gave is read, straight from your calendar's own service.
+- Public holidays, only if you turn them on: Google's public calendar of the country you picked.
+- Free photos for a wallpaper, only when you look for one: Wikimedia Commons gets the name of the photo or the words of the search.
+
+WHAT OPENS IN YOUR BROWSER
+A web search, a website and Google Home open in your own browser when you click them. What you typed goes to the site you chose, and that site's own privacy rules apply. Sidelight doesn't see what you do there.
+
+MICROSOFT
+Sidelight draws Home with Microsoft Edge WebView2, which is a part of Windows. It includes Microsoft Defender SmartScreen, which collects information about you and sends it to Microsoft, as the Microsoft Privacy Statement ( https://aka.ms/privacy ) and the page on SmartScreen ( https://learn.microsoft.com/legal/microsoft-edge/privacy#smartscreen ) say. WebView2 also sends Microsoft diagnostic data. How much is set in Windows: Settings > Privacy & security > Diagnostics & feedback. If WebView2 is missing on your PC, setup gets it from Microsoft.
+
+CLAUDE AND OTHER AIS
+Sidelight has no AI in it and sends nothing to one. If you make a wallpaper with an AI, you do that in that company's app, and its privacy rules apply. If you add Sidelight to the Claude app, Claude sees what you ask for, how your screens stand, pictures of the wallpapers made this way, and photos of yours only if you ask for one of them. It can't see your notes, apps or files.
+
+THE DOWNLOAD PAGE
+It has no cookies and no counter of its own. It lies on GitHub, which logs the addresses of visitors for security: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+
+QUESTIONS
+https://github.com/sidelight-desktop/sidelight/issues
+Please don't write anything private there, everybody can read it.

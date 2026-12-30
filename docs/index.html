@@ -53,11 +53,13 @@ a{color:inherit}
 .band>dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px clamp(28px,4vw,72px);margin-top:36px}
 dt{font-size:19px;font-weight:600;margin-bottom:6px}
 dd{max-width:58ch}
+.terms{margin-top:40px}
 .last{text-align:center;background:linear-gradient(#050608,#1c1206)}
 .last h2{margin-bottom:30px}
 .last .small{margin-top:20px}
 footer{border-top:1px solid var(--line);padding:26px max(5vw,20px);color:var(--dim);font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
 footer a{padding-block:10px}
+footer p{flex:0 0 100%;font-size:14px}
 @media(max-width:1080px){
 .hero>div{position:static;padding:64px 20px 44px;background:radial-gradient(ellipse 60% 70% at 50% 60%,#33210a,#050608)}
 .steps{grid-template-columns:1fr;gap:36px;max-width:520px;margin-inline:0}
@@ -73,7 +75,7 @@ footer a{padding-block:10px}
 <h1>Sidelight</h1>
 <p>A calm Home screen for Windows 11. The things you use sit at the sides, and the middle stays free for a slow, live picture.</p>
 <a class="get" href="https://github.com/sidelight-desktop/sidelight/releases/latest/download/Sidelight-Setup.exe">Download</a>
-<p class="small">One file, 47 MB. Free, with no account and no ads.</p>
+<p class="small">One file, 50 MB. Free, with no account and no ads.</p>
 <p class="small" id="pc">Sidelight runs on Windows 11. Open this page on that PC to download it.</p>
 </div>
 </header>
@@ -88,6 +90,7 @@ footer a{padding-block:10px}
 <li><div class="pane shot" aria-hidden="true"><img src="img/ribbon.jpg" alt=""></div>
 <h3>Home opens by itself</h3><p>Pick a look, a wallpaper and the apps you want to see. All of it can be changed later.</p></li>
 </ol>
+<p class="small terms">By installing Sidelight you accept its <a href="terms.html">terms</a>. In short: free to use, not to copy or sell, and without warranty.</p>
 </section>
 
 <section class="band walls">
@@ -105,7 +108,7 @@ footer a{padding-block:10px}
 <h2>Good to know</h2>
 <dl>
 <div><dt>It keeps itself up to date</dt><dd>A new version installs itself while nobody is using the PC, and one line on Home says what changed. One click goes back, and you can turn it off.</dd></div>
-<div><dt>Your things stay on your PC</dt><dd>Notes, to-dos and settings are never sent anywhere. The weather service gets a rough position or the city you type, and nothing else about you.</dd></div>
+<div><dt>Your things stay on your PC</dt><dd>Notes, to-dos and settings are never sent anywhere. The weather service gets a rough position or the city you type, and nothing else about you. <a href="privacy.html">What leaves your PC</a></dd></div>
 <div><dt>Nothing in Windows is replaced</dt><dd>Sidelight lies on top of your desktop. The taskbar, the Start menu and your files work as before.</dd></div>
 <div><dt>Taking it off again</dt><dd>Windows Settings, Apps, Installed apps, Sidelight, Uninstall. Your own wallpaper and desktop icons come back.</dd></div>
 </dl>
@@ -114,10 +117,11 @@ footer a{padding-block:10px}
 <section class="band last">
 <h2>Try it for an evening</h2>
 <a class="get" href="https://github.com/sidelight-desktop/sidelight/releases/latest/download/Sidelight-Setup.exe">Download</a>
-<p class="small">One file, 47 MB, for Windows 11</p>
+<p class="small">One file, 50 MB, for Windows 11</p>
 </section>
 
-<footer><span>Sidelight 2026.12.29w</span><a href="https://github.com/sidelight-desktop/sidelight/blob/main/CREDITS.txt">Photo and picture credits</a><a href="https://github.com/sidelight-desktop/sidelight/releases">What changed</a></footer>
+<footer><span>Sidelight 2026.12.30j</span><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="https://github.com/sidelight-desktop/sidelight/blob/main/CREDITS.txt">Photo and picture credits</a><a href="https://github.com/sidelight-desktop/sidelight/releases">What changed</a>
+<p>Sidelight is a project of its own. It is not made, approved or supported by Microsoft, Google, Spotify or any other company whose name it shows. Those names belong to their owners.</p></footer>
 <script>{
 if(!/Windows/.test(navigator.userAgent))document.getElementById('pc').style.display='block';
 for(const a of document.querySelectorAll('.get'))a.addEventListener('click',()=>setTimeout(()=>document.getElementById('next').scrollIntoView(),300));

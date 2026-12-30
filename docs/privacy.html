@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Privacy | Sidelight</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="favicon.ico">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#050608;color:#e4e0d8;font:17px/1.6 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:clamp(28px,5vw,72px) 20px 96px}
+h1,h2{font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;color:#f3f1ec;font-weight:400;line-height:1.15}
+h1{font-size:clamp(34px,4vw,48px);font-weight:300;letter-spacing:-.01em;margin:28px 0 8px}
+h2{font-size:23px;margin:38px 0 8px}
+p{margin:0 0 12px}
+.dim{color:#b4b0a8;font-size:15px}
+ul{margin:0;padding-left:1.2em}
+li{margin:0 0 12px;padding-left:.2em}
+b{font-weight:600;color:#f3f1ec}
+a{color:#ffd27a;overflow-wrap:anywhere}
+nav a{display:inline-block;padding:10px 0}
+:focus-visible{outline:3px solid #fff;outline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">Back to Sidelight</a></nav>
+<h1>Privacy</h1>
+<p class="dim">Last changed: December 28, 2026</p>
+<h2>In short</h2>
+<p>There is no account, there are no ads, and Sidelight doesn't count or report how you use it. The people who make it get nothing from your PC.</p>
+<h2>What stays on your PC</h2>
+<p>Your notes, to-dos, settings, photos and calendar addresses are kept in the folder %LOCAL<wbr>APPDATA%\DesktopOS and are not sent anywhere. The same goes for what Sidelight reads to show it to you, such as your apps, recent files, open windows, bookmarks and what is playing. Whoever can use your Windows account can read that folder. Uninstalling asks whether to keep it.</p>
+<h2>What Sidelight asks the internet for</h2>
+<p>Every service on the internet sees the address of the connection that asks. Apart from that, each of these gets only what stands here.</p>
+<ul>
+<li><b>Weather.</b> Open-Meteo.com gets a rough position (from Windows location, to about 5 miles) or the city you typed. Every half hour while Home is in sight. With Windows location off and no city typed, nothing is asked. Its logs are deleted after 90 days: <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a></li>
+<li><b>New versions.</b> GitHub.com is asked for the list of versions at every start and once a day, and gets nothing about you or your PC. Customize &gt; About turns it off.</li>
+<li><b>Weather warnings, off until you turn them on.</b> The National Weather Service of the United States (weather.gov) gets the same position.</li>
+<li><b>Exchange rates, only when you type a sum such as "100 usd to eur".</b> The day's rates come from frankfurter.dev. Your sum is not sent.</li>
+<li><b>Your calendar, only if you add one.</b> The address you gave is read, straight from your calendar's own service.</li>
+<li><b>Public holidays, only if you turn them on.</b> Google's public calendar of the country you picked.</li>
+<li><b>Free photos for a wallpaper, only when you look for one.</b> Wikimedia Commons gets the name of the photo or the words of the search.</li>
+</ul>
+<h2>What opens in your browser</h2>
+<p>A web search, a website and Google Home open in your own browser when you click them. What you typed goes to the site you chose, and that site's own privacy rules apply. Sidelight doesn't see what you do there.</p>
+<h2>Microsoft</h2>
+<p>Sidelight draws Home with Microsoft Edge WebView2, which is a part of Windows. It includes Microsoft Defender SmartScreen, which collects information about you and sends it to Microsoft, as the Microsoft Privacy Statement ( <a href="https://aka.ms/privacy">https://aka.ms/privacy</a> ) and the page on SmartScreen ( <a href="https://learn.microsoft.com/legal/microsoft-edge/privacy#smartscreen">https://learn.microsoft.com/legal/microsoft-edge/privacy#smartscreen</a> ) say. WebView2 also sends Microsoft diagnostic data. How much is set in Windows: Settings &gt; Privacy &amp; security &gt; Diagnostics &amp; feedback. If WebView2 is missing on your PC, setup gets it from Microsoft.</p>
+<h2>Claude and other AIs</h2>
+<p>Sidelight has no AI in it and sends nothing to one. If you make a wallpaper with an AI, you do that in that company's app, and its privacy rules apply. If you add Sidelight to the Claude app, Claude sees what you ask for, how your screens stand, pictures of the wallpapers made this way, and photos of yours only if you ask for one of them. It can't see your notes, apps or files.</p>
+<h2>The download page</h2>
+<p>It has no cookies and no counter of its own. It lies on GitHub, which logs the addresses of visitors for security: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a></p>
+<h2>Questions</h2>
+<p><a href="https://github.com/sidelight-desktop/sidelight/issues">https://github.com/sidelight-desktop/sidelight/issues</a></p>
+<p>Please don't write anything private there, everybody can read it.</p>
+</main>
+</body>
+</html>

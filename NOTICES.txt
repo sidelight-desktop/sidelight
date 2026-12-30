@@ -1,0 +1,40 @@
+Parts of Sidelight that other people made
+Where the pictures in the wallpapers come from is in engine\wallpapers\CREDITS.txt.
+
+ical.js (engine\ical.min.cjs), by Philipp Kewisch and others, under the Mozilla Public License 2.0 (mozilla.org/MPL/2.0). Its source: github.com/kewisch/ical.js
+
+Node.js (engine\node\node.exe), by the Node.js contributors, under the MIT License. Its text, and the licenses of the parts that Node.js itself is made of: engine\node\LICENSE. Its source: github.com/nodejs/node
+
+Weather data by Open-Meteo.com, under the Creative Commons Attribution 4.0 license (creativecommons.org/licenses/by/4.0). Places are found with data from GeoNames (geonames.org), under the same license. Both are asked over the internet and are not part of this package.
+
+The names of free photos in engine\photos.txt are from Wikimedia Commons (commons.wikimedia.org). Who took a photo, and its license, stand beside it in the list you pick from.
+
+Microsoft Edge WebView2 (engine\Microsoft.Web.WebView2.Core.dll, Microsoft.Web.WebView2.WinForms.dll, WebView2Loader.dll):
+
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * The name of Microsoft Corporation, or the names of its contributors 
+may not be used to endorse or promote products derived from this
+software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

@@ -1,0 +1,38 @@
+Terms of use for Sidelight
+Last changed: December 28, 2026
+
+WHAT YOU MAY DO
+This version of Sidelight costs nothing. You may use it on as many PCs as you like, at home and at work. Tell others about it with a link to its page: https://sidelight-desktop.github.io/sidelight/
+
+WHAT YOU MAY NOT DO
+Sidelight belongs to the Sidelight authors, and all rights that are not given here stay with them. That it costs nothing doesn't make it open source or free to take. Without their written permission you may not:
+- Sell it, rent it out or charge for it.
+- Pass on copies or put it up for download somewhere else. Copies elsewhere get old, and nobody can tell what was done to them.
+- Change it and pass that on, or use its code, its pictures or its name in something else.
+- Take it apart to copy how it is made, except where the law allows that whatever these terms say.
+
+LATER VERSIONS
+Sidelight may cost something later, or come with other terms. Nothing here promises that later versions are free.
+
+NO WARRANTY
+Sidelight is provided "as is", without warranty of any kind, express or implied, including the implied warranties of merchantability, fitness for a particular purpose, title and noninfringement. You use it at your own risk.
+
+LIABILITY
+As far as the law allows, the Sidelight authors are not liable for any claim or damage that comes from Sidelight, from using it or from not being able to use it. That includes lost files, lost time, lost income and damage to a PC. Some places don't allow every one of these limits. There, what the law requires applies, and the rest of these terms stays in force.
+
+DON'T RELY ON IT WHERE IT MATTERS
+Weather, weather warnings, reminders, calendar events and exchange rates can be late, wrong or missing. Don't use them to protect people or property, or for decisions about money.
+
+THINGS BY OTHERS
+Some parts of Sidelight, and the pictures in some wallpapers, were made by others and keep their own licenses: NOTICES.txt and CREDITS.txt. What those licenses allow you, these terms don't take away. Websites and services that you open from Sidelight have terms of their own.
+
+YOUR OWN PICTURES
+Photos, videos and wallpapers that you add stay yours. See to it that you may use them, before you share them.
+
+NOT CONNECTED WITH ANYBODY NAMED HERE
+Sidelight is a project of its own. It is not made, approved or supported by Microsoft, Google, Spotify, Anthropic, OpenAI or any other company whose name, program or website it shows. Those names and marks belong to their owners, and are only used to say what is meant.
+
+CHANGES AND QUESTIONS
+A new version can bring new terms. The ones that came with your version are in its folder. Questions: https://github.com/sidelight-desktop/sidelight/issues
+
+Copyright (c) 2026 the Sidelight authors. All rights reserved.
